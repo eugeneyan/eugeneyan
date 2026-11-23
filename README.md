@@ -11,7 +11,7 @@ I build recommendation systems and AI-powered experiences that serve customers a
 ### 📝 Recent Writing
 
 <!-- writing starts -->
-* [How Public Evals Work and Fail, and What Should Change](https://eugeneyan.com/writing/public-evals) - Thu, 19 Nov 2026
+* [How Public Evals Work, Where They Break, and What Should Change](https://eugeneyan.com/writing/public-evals) - Sun, 22 Nov 2026
 * [AI Engineer 2026 - Using LLMs to Secure Source Code](https://eugeneyan.com/speaking/aie-2026) - Tue, 30 Jun 2026
 * [Patterns for Building Cybersecurity Evals](https://eugeneyan.com/writing/cybersecurity-evals) - Sun, 21 Jun 2026
 * [Using LLMs to Secure Source Code](https://eugeneyan.com/writing/secure-source-code) - Wed, 27 May 2026
