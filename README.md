@@ -11,14 +11,14 @@ I build recommendation systems and AI-powered experiences that serve customers a
 ### 📝 Recent Writing
 
 <!-- writing starts -->
+* [NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore](https://eugeneyan.com/speaking/neurips-2026) - Sat, 12 Dec 2026
 * [Lessons from 12 Evals: Where They Break and What to Measure Instead](https://eugeneyan.com/writing/public-evals) - Sun, 22 Nov 2026
 * [AI Engineer 2026 - Using LLMs to Secure Source Code](https://eugeneyan.com/speaking/aie-2026) - Tue, 30 Jun 2026
 * [Patterns for Building Cybersecurity Evals](https://eugeneyan.com/writing/cybersecurity-evals) - Sun, 21 Jun 2026
 * [Using LLMs to Secure Source Code](https://eugeneyan.com/writing/secure-source-code) - Wed, 27 May 2026
-* [How to Work and Compound with AI](https://eugeneyan.com/writing/working-with-ai) - Sun, 03 May 2026
 <!-- writing ends -->
 
-View the archives (<!-- writing_count starts -->215<!-- writing_count ends --> posts) @ [eugeneyan.com](https://eugeneyan.com).
+View the archives (<!-- writing_count starts -->216<!-- writing_count ends --> posts) @ [eugeneyan.com](https://eugeneyan.com).
 
 ---
 <a href="https://github.com/eugeneyan/eugeneyan/actions"><img src="https://github.com/eugeneyan/eugeneyan/workflows/Build%20README/badge.svg" align="right" alt="Build README"></a>
