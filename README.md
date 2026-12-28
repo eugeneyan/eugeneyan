@@ -12,7 +12,7 @@ I build recommendation systems and AI-powered experiences that serve customers a
 
 <!-- writing starts -->
 * [2026 Year in Review](https://eugeneyan.com/writing/2026-review) - Sat, 26 Dec 2026
-* [NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore](https://eugeneyan.com/speaking/neurips-2026) - Sat, 12 Dec 2026
+* [NeurIPS 2026 Workshop Keynote - Evals: The Rest of the Iceberg and Horizons to Explore](https://eugeneyan.com/speaking/neurips-2026) - Sat, 12 Dec 2026
 * [Lessons from 12 Evals: Where They Break and What to Measure Instead](https://eugeneyan.com/writing/public-evals) - Sun, 22 Nov 2026
 * [AI Engineer 2026 - Using LLMs to Secure Source Code](https://eugeneyan.com/speaking/aie-2026) - Tue, 30 Jun 2026
 * [Patterns for Building Cybersecurity Evals](https://eugeneyan.com/writing/cybersecurity-evals) - Sun, 21 Jun 2026
